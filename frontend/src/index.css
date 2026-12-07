@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest-950: #0b291b;
+  --color-forest-900: #14452f;
+  --color-forest-800: #1b4332;
+  --color-forest-700: #2d6a4f;
+  --color-leaf-500: #40916c;
+  --color-leaf-400: #52b788;
+  --color-leaf-200: #b7e4c7;
+  --color-leaf-100: #d8f3dc;
+  --color-leaf-50: #edf8f0;
+  --color-beige-100: #f7f5ee;
+  --color-beige-200: #efece3;
+  --color-beige-300: #e2ddd0;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #f7f5ee;
+    color: #12261c;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-6px);
+  }
+}
+
+.animate-fade-up {
+  animation: fadeSlideUp 0.45s ease-out both;
+}
+
+.animate-float-slow {
+  animation: floatSlow 4.5s ease-in-out infinite;
+}
