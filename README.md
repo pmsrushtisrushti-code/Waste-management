@@ -27,7 +27,18 @@ GreenLoop is a full-stack digital waste recycling marketplace built with the MER
   - Platform-wide real-time statistics, user management (search, filter, suspend/activate, delete), pickup monitoring, and full CRUD management for waste categories.
 
 ---
+## Waste Recycling Workflow
 
+GreenLoop follows a simple workflow to make recyclable waste collection easier:
+
+1. **Household Registration:** Households create an account and log in to the platform.
+2. **Schedule Pickup:** Households select the waste category and submit a pickup request.
+3. **Collector Acceptance:** Scrap collectors browse available requests and accept a pickup.
+4. **Pickup Tracking:** The household can track the pickup through different status stages.
+5. **Material Recycling:** Recycling companies view collected recyclable materials, claim batches, and update their processing status.
+6. **Admin Monitoring:** Administrators monitor users, pickup requests, waste categories, and platform activities.
+
+This workflow connects households, scrap collectors, and recycling companies to support organized waste collection and recycling.
 ## Project Structure
 
 ```text
