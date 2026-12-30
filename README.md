@@ -176,3 +176,4 @@ npm run build
 | `/api/admin/categories` | POST / PUT / DELETE | Admin | Manage waste categories |
 | `/api/stats/public` | GET | Public | Public environmental stats & categories |
 | `/api/stats/dashboard` | GET | Authenticated | Real-time role dashboard metrics |
+> This repository is a work in progress, created to bring together ideas, code, and useful resources in one place; explore the project, learn from its contents, and feel free to contribute improvements, report issues, or suggest new features that can help make it better for everyone.
